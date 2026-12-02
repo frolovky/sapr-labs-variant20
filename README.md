@@ -28,3 +28,21 @@
 ## Проверка и слияние
 
 В ветке test выполнено `python verify_lab1.py --all-inputs`: PASS для всех 1024 комбинаций. Изменения develop объединены с test; проверенный результат возвращён в main. Ветки сохранены для просмотра истории задания.
+
+### История перед добавлением отчёта
+
+```text
+*   4d4c4d7 (HEAD -> main) Merge tested changes back into original main branch
+|\  
+| * 805368b (test) Record successful source verification on test
+| * 2c0a0e6 Merge develop into test for verification
+|/| 
+| * 3d62050 (develop) Add full 1024-input verification on develop
+* | 81478ff Document submission rules on original main branch
+|/  
+* a4146a7 Organize four labs and add executable source verification
+* 63a902d Add verified DE1 FPGA programming file
+* 2bb02cc Add area and timing reports from successful compilation
+* d95ca45 Add virtual clock and I/O timing constraints
+* b97f87c Add lab 1 variant 20 source code and DE1 project
+```
