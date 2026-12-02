@@ -1,0 +1,37 @@
+set_global_assignment -name FAMILY "Cyclone II"
+set_global_assignment -name DEVICE EP2C20F484C7
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_global_assignment -name TOP_LEVEL_ENTITY lab1
+set_global_assignment -name BDF_FILE lab1.bdf
+set_global_assignment -name VERILOG_FILE Reg1L.v
+set_global_assignment -name VERILOG_FILE rsp.v
+set_global_assignment -name SDC_FILE lab1.sdc
+set_location_assignment PIN_A4 -to C
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to C
+set_location_assignment PIN_L22 -to D[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to D[0]
+set_location_assignment PIN_L21 -to D[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to D[1]
+set_location_assignment PIN_M22 -to D[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to D[2]
+set_location_assignment PIN_V12 -to D[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to D[3]
+set_location_assignment PIN_W12 -to D[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to D[4]
+set_location_assignment PIN_U12 -to D[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to D[5]
+set_location_assignment PIN_U11 -to D[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to D[6]
+set_location_assignment PIN_M2 -to D[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to D[7]
+set_location_assignment PIN_M1 -to D[8]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to D[8]
+set_location_assignment PIN_L2 -to D[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to D[9]
+set_location_assignment PIN_V22 -to Y[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Y[0]
+set_location_assignment PIN_W22 -to Y[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Y[1]
+set_location_assignment PIN_W21 -to Y[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Y[2]
