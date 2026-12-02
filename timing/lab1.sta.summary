@@ -1,0 +1,21 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow Model Setup 'virt_clk'
+Slack : 9.909
+TNS   : 0.000
+
+Type  : Slow Model Hold 'virt_clk'
+Slack : 7.819
+TNS   : 0.000
+
+Type  : Fast Model Setup 'virt_clk'
+Slack : 15.545
+TNS   : 0.000
+
+Type  : Fast Model Hold 'virt_clk'
+Slack : 3.516
+TNS   : 0.000
+
+------------------------------------------------------------
