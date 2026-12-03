@@ -1,0 +1,3 @@
+f321347532c21d4fdb4ac1cfd86473d3ebc65ee1cd09dc4bee1962bae396e87c  firmware.hex
+3b23b53239948de2c7d7f5c80cb0813e539f59fbe285dc193c170db8ae6a30f2  results/firmware.elf
+bd5715c50cdc24783b03670006b9cebeaa6a65140baabfe9577fdb8841c01d3a  results/board_top.sof
