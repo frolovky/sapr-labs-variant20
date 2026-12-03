@@ -1,0 +1,747 @@
+# do nios_sim.do 
+# board_tb
+# nios_system/simulation
+# [exec] file_copy 
+# List Of Command Line Aliases 
+# 
+# file_copy                     -- Copy ROM/RAM files to simulation directory 
+# 
+# dev_com                       -- Compile device library files 
+# 
+# com                           -- Compile the design files in correct order 
+# 
+# elab                          -- Elaborate top level design 
+# 
+# elab_debug                    -- Elaborate the top level design with novopt option 
+# 
+# ld                            -- Compile all the design files and elaborate the top level design 
+# 
+# ld_debug                      -- Compile all the design files and elaborate the top level design with -novopt 
+# 
+# 
+# 
+# List Of Variables 
+# 
+# TOP_LEVEL_NAME                -- Top level module name. 
+# 
+# SYSTEM_INSTANCE_NAME          -- Instantiated system module name inside top level module. 
+# 
+# QSYS_SIMDIR                   -- Qsys base simulation directory. 
+# 
+# QUARTUS_INSTALL_DIR           -- Quartus installation directory. 
+# [exec] file_copy 
+# [exec] dev_com 
+# [exec] com 
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_irq_mapper
+# 
+# Top level modules:
+# 	nios_system_irq_mapper
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_merlin_arbitrator
+# -- Compiling module altera_merlin_arb_adder
+# 
+# Top level modules:
+# 	altera_merlin_arbitrator
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_rsp_xbar_mux_001
+# 
+# Top level modules:
+# 	nios_system_rsp_xbar_mux_001
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_merlin_arbitrator
+# -- Compiling module altera_merlin_arb_adder
+# 
+# Top level modules:
+# 	altera_merlin_arbitrator
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_rsp_xbar_mux
+# 
+# Top level modules:
+# 	nios_system_rsp_xbar_mux
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_rsp_xbar_demux_002
+# 
+# Top level modules:
+# 	nios_system_rsp_xbar_demux_002
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_merlin_arbitrator
+# -- Compiling module altera_merlin_arb_adder
+# 
+# Top level modules:
+# 	altera_merlin_arbitrator
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_cmd_xbar_mux
+# 
+# Top level modules:
+# 	nios_system_cmd_xbar_mux
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_cmd_xbar_demux_001
+# 
+# Top level modules:
+# 	nios_system_cmd_xbar_demux_001
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_cmd_xbar_demux
+# 
+# Top level modules:
+# 	nios_system_cmd_xbar_demux
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_reset_controller
+# 
+# Top level modules:
+# 	altera_reset_controller
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_reset_synchronizer
+# 
+# Top level modules:
+# 	altera_reset_synchronizer
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_id_router_002_default_decode
+# -- Compiling module nios_system_id_router_002
+# 
+# Top level modules:
+# 	nios_system_id_router_002
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_id_router_default_decode
+# -- Compiling module nios_system_id_router
+# 
+# Top level modules:
+# 	nios_system_id_router
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_addr_router_001_default_decode
+# -- Compiling module nios_system_addr_router_001
+# 
+# Top level modules:
+# 	nios_system_addr_router_001
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_addr_router_default_decode
+# -- Compiling module nios_system_addr_router
+# 
+# Top level modules:
+# 	nios_system_addr_router
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_avalon_sc_fifo
+# 
+# Top level modules:
+# 	altera_avalon_sc_fifo
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_merlin_slave_agent
+# ** Warning: nios_system/simulation/submodules/altera_merlin_slave_agent.sv(584): (vlog-2186) SystemVerilog testbench feature
+# 
+# (randomization, coverage or assertion) detected in the design.
+# 
+# These features are only supported in Questasim.
+# 
+# ** Warning: nios_system/simulation/submodules/altera_merlin_slave_agent.sv(469): (vlog-2583) [SVCHK] - Some checking for conflicts with always_comb and always_latch variables not yet supported. Run vopt to provide additional design-level checks.
+# 
+# ** Warning: nios_system/simulation/submodules/altera_merlin_slave_agent.sv(470): (vlog-2583) [SVCHK] - Some checking for conflicts with always_comb and always_latch variables not yet supported. Run vopt to provide additional design-level checks.
+# 
+# ** Warning: nios_system/simulation/submodules/altera_merlin_slave_agent.sv(471): (vlog-2583) [SVCHK] - Some checking for conflicts with always_comb and always_latch variables not yet supported. Run vopt to provide additional design-level checks.
+# 
+# ** Warning: nios_system/simulation/submodules/altera_merlin_slave_agent.sv(34): (vlog-2186) SystemVerilog testbench feature
+# 
+# (randomization, coverage or assertion) detected in the design.
+# 
+# These features are only supported in Questasim.
+# 
+# 
+# Top level modules:
+# 	altera_merlin_slave_agent
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_merlin_burst_uncompressor
+# 
+# Top level modules:
+# 	altera_merlin_burst_uncompressor
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_merlin_master_agent
+# 
+# Top level modules:
+# 	altera_merlin_master_agent
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_merlin_slave_translator
+# 
+# Top level modules:
+# 	altera_merlin_slave_translator
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module altera_merlin_master_translator
+# 
+# Top level modules:
+# 	altera_merlin_master_translator
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module avalon_apb
+# 
+# Top level modules:
+# 	avalon_apb
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module apb_slave
+# 
+# Top level modules:
+# 	apb_slave
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_timer
+# 
+# Top level modules:
+# 	nios_system_timer
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_uart_sim_scfifo_w
+# -- Compiling module nios_system_uart_scfifo_w
+# -- Compiling module nios_system_uart_sim_scfifo_r
+# -- Compiling module nios_system_uart_scfifo_r
+# -- Compiling module nios_system_uart
+# 
+# Top level modules:
+# 	nios_system_uart
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_leds
+# 
+# Top level modules:
+# 	nios_system_leds
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_switches
+# 
+# Top level modules:
+# 	nios_system_switches
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_ram
+# 
+# Top level modules:
+# 	nios_system_ram
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_cpu_register_bank_a_module
+# -- Compiling module nios_system_cpu_register_bank_b_module
+# -- Compiling module nios_system_cpu_nios2_oci_debug
+# -- Compiling module nios_system_cpu_ociram_sp_ram_module
+# -- Compiling module nios_system_cpu_nios2_ocimem
+# -- Compiling module nios_system_cpu_nios2_avalon_reg
+# -- Compiling module nios_system_cpu_nios2_oci_break
+# -- Compiling module nios_system_cpu_nios2_oci_xbrk
+# -- Compiling module nios_system_cpu_nios2_oci_dbrk
+# -- Compiling module nios_system_cpu_nios2_oci_itrace
+# -- Compiling module nios_system_cpu_nios2_oci_td_mode
+# -- Compiling module nios_system_cpu_nios2_oci_dtrace
+# -- Compiling module nios_system_cpu_nios2_oci_compute_tm_count
+# -- Compiling module nios_system_cpu_nios2_oci_fifowp_inc
+# -- Compiling module nios_system_cpu_nios2_oci_fifocount_inc
+# -- Compiling module nios_system_cpu_nios2_oci_fifo
+# -- Compiling module nios_system_cpu_nios2_oci_pib
+# -- Compiling module nios_system_cpu_nios2_oci_im
+# -- Compiling module nios_system_cpu_nios2_performance_monitors
+# -- Compiling module nios_system_cpu_nios2_oci
+# -- Compiling module nios_system_cpu
+# 
+# Top level modules:
+# 	nios_system_cpu_nios2_performance_monitors
+# 	nios_system_cpu
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_cpu_jtag_debug_module_sysclk
+# 
+# Top level modules:
+# 	nios_system_cpu_jtag_debug_module_sysclk
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_cpu_jtag_debug_module_tck
+# 
+# Top level modules:
+# 	nios_system_cpu_jtag_debug_module_tck
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_cpu_jtag_debug_module_wrapper
+# 
+# Top level modules:
+# 	nios_system_cpu_jtag_debug_module_wrapper
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_cpu_oci_test_bench
+# 
+# Top level modules:
+# 	nios_system_cpu_oci_test_bench
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system_cpu_test_bench
+# 
+# Top level modules:
+# 	nios_system_cpu_test_bench
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module nios_system
+# 
+# Top level modules:
+# 	nios_system
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module board_top
+# -- Compiling module board_tb
+# 
+# Top level modules:
+# 	board_tb
+# [exec] elab_debug 
+# vsim -L work -L work_lib -L irq_mapper -L rsp_xbar_mux_001 -L rsp_xbar_mux -L rsp_xbar_demux_002 -L cmd_xbar_mux -L cmd_xbar_demux_001 -L cmd_xbar_demux -L rst_controller -L id_router_002 -L id_router -L addr_router_001 -L addr_router -L ram_s1_translator_avalon_universal_slave_0_agent_rsp_fifo -L ram_s1_translator_avalon_universal_slave_0_agent -L cpu_instruction_master_translator_avalon_universal_master_0_agent -L ram_s1_translator -L cpu_instruction_master_translator -L regs -L timer -L uart -L leds -L switches -L ram -L cpu -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneii_ver -t ps -novopt board_tb 
+# Loading sv_std.std
+# Loading work.board_tb
+# Loading work.board_top
+# Loading work.nios_system
+# Loading cpu.nios_system_cpu
+# Loading cpu.nios_system_cpu_test_bench
+# Loading cpu.nios_system_cpu_register_bank_a_module
+# Loading altera_mf_ver.altsyncram
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION
+# Loading cpu.nios_system_cpu_register_bank_b_module
+# Loading cpu.nios_system_cpu_nios2_oci
+# Loading cpu.nios_system_cpu_nios2_oci_debug
+# Loading altera_mf_ver.altera_std_synchronizer
+# Loading cpu.nios_system_cpu_nios2_ocimem
+# Loading cpu.nios_system_cpu_ociram_sp_ram_module
+# Loading cpu.nios_system_cpu_nios2_avalon_reg
+# Loading cpu.nios_system_cpu_nios2_oci_break
+# Loading cpu.nios_system_cpu_nios2_oci_xbrk
+# Loading cpu.nios_system_cpu_nios2_oci_dbrk
+# Loading cpu.nios_system_cpu_nios2_oci_itrace
+# Loading cpu.nios_system_cpu_nios2_oci_dtrace
+# Loading cpu.nios_system_cpu_nios2_oci_td_mode
+# Loading cpu.nios_system_cpu_nios2_oci_fifo
+# Loading cpu.nios_system_cpu_nios2_oci_compute_tm_count
+# Loading cpu.nios_system_cpu_nios2_oci_fifowp_inc
+# Loading cpu.nios_system_cpu_nios2_oci_fifocount_inc
+# Loading cpu.nios_system_cpu_oci_test_bench
+# Loading cpu.nios_system_cpu_nios2_oci_pib
+# Loading cpu.nios_system_cpu_nios2_oci_im
+# Loading cpu.nios_system_cpu_jtag_debug_module_wrapper
+# Loading cpu.nios_system_cpu_jtag_debug_module_tck
+# Loading cpu.nios_system_cpu_jtag_debug_module_sysclk
+# Loading ram.nios_system_ram
+# Loading switches.nios_system_switches
+# Loading leds.nios_system_leds
+# Loading uart.nios_system_uart
+# Loading uart.nios_system_uart_scfifo_w
+# Loading uart.nios_system_uart_sim_scfifo_w
+# Loading uart.nios_system_uart_scfifo_r
+# Loading uart.nios_system_uart_sim_scfifo_r
+# Loading timer.nios_system_timer
+# Loading regs.avalon_apb
+# Loading regs.apb_slave
+# Loading cpu_instruction_master_translator.altera_merlin_master_translator
+# Loading ram_s1_translator.altera_merlin_slave_translator
+# Loading cpu_instruction_master_translator_avalon_universal_master_0_agent.altera_merlin_master_agent
+# Loading ram_s1_translator_avalon_universal_slave_0_agent.altera_merlin_slave_agent
+# Loading ram_s1_translator_avalon_universal_slave_0_agent.altera_merlin_burst_uncompressor
+# Loading ram_s1_translator_avalon_universal_slave_0_agent_rsp_fifo.altera_avalon_sc_fifo
+# Loading addr_router.nios_system_addr_router
+# Loading addr_router.nios_system_addr_router_default_decode
+# Loading addr_router_001.nios_system_addr_router_001
+# Loading addr_router_001.nios_system_addr_router_001_default_decode
+# Loading id_router.nios_system_id_router
+# Loading id_router.nios_system_id_router_default_decode
+# Loading id_router_002.nios_system_id_router_002
+# Loading id_router_002.nios_system_id_router_002_default_decode
+# Loading rst_controller.altera_reset_controller
+# Loading cmd_xbar_demux.nios_system_cmd_xbar_demux
+# Loading cmd_xbar_demux_001.nios_system_cmd_xbar_demux_001
+# Loading cmd_xbar_mux.nios_system_cmd_xbar_mux
+# Loading cmd_xbar_mux.altera_merlin_arbitrator
+# Loading cmd_xbar_mux.altera_merlin_arb_adder
+# Loading rsp_xbar_demux_002.nios_system_rsp_xbar_demux_002
+# Loading rsp_xbar_mux.nios_system_rsp_xbar_mux
+# Loading rsp_xbar_mux.altera_merlin_arbitrator
+# Loading rsp_xbar_mux.altera_merlin_arb_adder
+# Loading rsp_xbar_mux_001.nios_system_rsp_xbar_mux_001
+# Loading rsp_xbar_mux_001.altera_merlin_arbitrator
+# Loading rsp_xbar_mux_001.altera_merlin_arb_adder
+# Loading irq_mapper.nios_system_irq_mapper
+# Loading rst_controller.altera_reset_synchronizer
+# ** Warning: (vsim-8311) System Verilog assertions are supported only in Questasim.
+# 
+# ** Warning: (vsim-3017) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Too few port connections. Expected 23, found 6.
+# 
+#         Region: /board_tb/dut/system_i/cpu/nios_system_cpu_register_bank_a/the_altsyncram
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'wren_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'rden_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'rden_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'data_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'clock1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'clocken0'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'clocken1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'clocken2'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'clocken3'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'aclr0'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'aclr1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'byteena_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'byteena_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'addressstall_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'addressstall_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'q_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(55): [TFMPC] - Missing connection for port 'eccstatus'.
+# 
+# ** Warning: (vsim-3017) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Too few port connections. Expected 23, found 6.
+# 
+#         Region: /board_tb/dut/system_i/cpu/nios_system_cpu_register_bank_b/the_altsyncram
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'wren_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'rden_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'rden_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'data_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'clock1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'clocken0'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'clocken1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'clocken2'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'clocken3'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'aclr0'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'aclr1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'byteena_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'byteena_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'addressstall_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'addressstall_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'q_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(118): [TFMPC] - Missing connection for port 'eccstatus'.
+# 
+# ** Warning: (vsim-3017) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Too few port connections. Expected 23, found 6.
+# 
+#         Region: /board_tb/dut/system_i/cpu/the_nios_system_cpu_nios2_oci/the_nios_system_cpu_nios2_ocimem/nios_system_cpu_ociram_sp_ram/the_altsyncram
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'wren_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'rden_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'rden_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'data_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'address_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'clock1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'clocken0'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'clocken1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'clocken2'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'clocken3'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'aclr0'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'aclr1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'byteena_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'addressstall_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'addressstall_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'q_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_cpu.v(322): [TFMPC] - Missing connection for port 'eccstatus'.
+# 
+# ** Warning: (vsim-3015) nios_system/simulation/submodules/nios_system_cpu.v(2937): [PCDPC] - Port size (16 or 16) does not match connection size (38) for port 'jdo'. The port definition is at: nios_system/simulation/submodules/nios_system_cpu.v(1307).
+# 
+#         Region: /board_tb/dut/system_i/cpu/the_nios_system_cpu_nios2_oci/the_nios_system_cpu_nios2_oci_itrace
+# ** Warning: (vsim-3017) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Too few port connections. Expected 23, found 7.
+# 
+#         Region: /board_tb/dut/system_i/ram/the_altsyncram
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'wren_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'rden_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'rden_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'data_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'address_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'clock1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'clocken1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'clocken2'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'clocken3'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'aclr0'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'aclr1'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'byteena_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'addressstall_a'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'addressstall_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'q_b'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/submodules/nios_system_ram.v(62): [TFMPC] - Missing connection for port 'eccstatus'.
+# 
+# ** Warning: (vsim-3017) nios_system/simulation/nios_system.v(561): [TFMPC] - Too few port connections. Expected 12, found 10.
+# 
+#         Region: /board_tb/dut/system_i/uart
+# ** Warning: (vsim-3722) nios_system/simulation/nios_system.v(561): [TFMPC] - Missing connection for port 'dataavailable'.
+# 
+# ** Warning: (vsim-3722) nios_system/simulation/nios_system.v(561): [TFMPC] - Missing connection for port 'readyfordata'.
+# 
+# ** Warning: Design size of 68 instances exceeds ModelSim ALTERA recommended capacity.
+# This may because you are loading cell libraries which are not recommended with
+# the ModelSim Altera version. Expect performance to be adversely affected.
+# 1510000 APB WRITE addr=00000000 data=00000014 error=0
+# 1710000 APB WRITE addr=00000004 data=05012005 error=0
+# 1910000 APB WRITE addr=00000008 data=544f4d42 error=0
+# 2110000 APB WRITE addr=0000000c data=4d494b48 error=0
+# 2310000 APB  READ addr=00000000 data=00000014 error=0
+# 2670000 APB  READ addr=00000004 data=05012005 error=0
+# 3030000 APB  READ addr=00000008 data=544f4d42 error=0
+# 3390000 APB  READ addr=0000000c data=4d494b48 error=0
+# 4090000 APB  READ addr=00000000 data=00000014 error=0
+# 5590000 APB  READ addr=00000000 data=00000014 error=0
+# 7090000 APB  READ addr=00000000 data=00000014 error=0
+# 8590000 APB  READ addr=00000000 data=00000014 error=0
+# 10090000 APB  READ addr=00000000 data=00000014 error=0
+# 11590000 APB  READ addr=00000000 data=00000014 error=0
+# 13090000 APB  READ addr=00000000 data=00000014 error=0
+# 14590000 APB  READ addr=00000000 data=00000014 error=0
+# 16090000 APB  READ addr=00000000 data=00000014 error=0
+# 17590000 APB  READ addr=00000000 data=00000014 error=0
+# 19090000 APB  READ addr=00000000 data=00000014 error=0
+# 20590000 APB  READ addr=00000000 data=00000014 error=0
+# 22830000 APB  READ addr=00000000 data=00000014 error=0
+# 25070000 APB  READ addr=00000000 data=00000014 error=0
+# 27310000 APB  READ addr=00000000 data=00000014 error=0
+# 29550000 APB  READ addr=00000000 data=00000014 error=0
+# 31790000 APB  READ addr=00000000 data=00000014 error=0
+# 34030000 APB  READ addr=00000000 data=00000014 error=0
+# 36270000 APB  READ addr=00000000 data=00000014 error=0
+# 39250000 APB  READ addr=00000000 data=00000014 error=0
+# 42230000 APB  READ addr=00000000 data=00000014 error=0
+# 45210000 APB  READ addr=00000000 data=00000014 error=0
+# 48190000 APB  READ addr=00000000 data=00000014 error=0
+# 51170000 APB  READ addr=00000000 data=00000014 error=0
+# 54890000 APB  READ addr=00000000 data=00000014 error=0
+# 58610000 APB  READ addr=00000000 data=00000014 error=0
+# 62330000 APB  READ addr=00000000 data=00000014 error=0
+# 66050000 APB  READ addr=00000000 data=00000014 error=0
+# 66550000 APB  READ addr=00000004 data=05012005 error=0
+# 68050000 APB  READ addr=00000000 data=00000014 error=0
+# 68550000 APB  READ addr=00000004 data=05012005 error=0
+# 70050000 APB  READ addr=00000000 data=00000014 error=0
+# 70550000 APB  READ addr=00000004 data=05012005 error=0
+# 72050000 APB  READ addr=00000000 data=00000014 error=0
+# 72550000 APB  READ addr=00000004 data=05012005 error=0
+# 74050000 APB  READ addr=00000000 data=00000014 error=0
+# 74550000 APB  READ addr=00000004 data=05012005 error=0
+# 76050000 APB  READ addr=00000000 data=00000014 error=0
+# 76550000 APB  READ addr=00000004 data=05012005 error=0
+# 78050000 APB  READ addr=00000000 data=00000014 error=0
+# 78550000 APB  READ addr=00000004 data=05012005 error=0
+# 80050000 APB  READ addr=00000000 data=00000014 error=0
+# 80550000 APB  READ addr=00000004 data=05012005 error=0
+# 82050000 APB  READ addr=00000000 data=00000014 error=0
+# 82550000 APB  READ addr=00000004 data=05012005 error=0
+# 84790000 APB  READ addr=00000000 data=00000014 error=0
+# 85290000 APB  READ addr=00000004 data=05012005 error=0
+# 87530000 APB  READ addr=00000000 data=00000014 error=0
+# 88030000 APB  READ addr=00000004 data=05012005 error=0
+# 90270000 APB  READ addr=00000000 data=00000014 error=0
+# 90770000 APB  READ addr=00000004 data=05012005 error=0
+# 93010000 APB  READ addr=00000000 data=00000014 error=0
+# 93510000 APB  READ addr=00000004 data=05012005 error=0
+# 95750000 APB  READ addr=00000000 data=00000014 error=0
+# 96250000 APB  READ addr=00000004 data=05012005 error=0
+# 99230000 APB  READ addr=00000000 data=00000014 error=0
+# 99730000 APB  READ addr=00000004 data=05012005 error=0
+# 102710000 APB  READ addr=00000000 data=00000014 error=0
+# 103210000 APB  READ addr=00000004 data=05012005 error=0
+# 106190000 APB  READ addr=00000000 data=00000014 error=0
+# 106690000 APB  READ addr=00000004 data=05012005 error=0
+# 109670000 APB  READ addr=00000000 data=00000014 error=0
+# 110170000 APB  READ addr=00000004 data=05012005 error=0
+# 113150000 APB  READ addr=00000000 data=00000014 error=0
+# 113650000 APB  READ addr=00000004 data=05012005 error=0
+# 117370000 APB  READ addr=00000000 data=00000014 error=0
+# 117870000 APB  READ addr=00000004 data=05012005 error=0
+# 121590000 APB  READ addr=00000000 data=00000014 error=0
+# 122090000 APB  READ addr=00000004 data=05012005 error=0
+# 125810000 APB  READ addr=00000000 data=00000014 error=0
+# 126310000 APB  READ addr=00000004 data=05012005 error=0
+# 126810000 APB  READ addr=00000008 data=544f4d42 error=0
+# 128310000 APB  READ addr=00000000 data=00000014 error=0
+# 128810000 APB  READ addr=00000004 data=05012005 error=0
+# 129310000 APB  READ addr=00000008 data=544f4d42 error=0
+# 130810000 APB  READ addr=00000000 data=00000014 error=0
+# 131310000 APB  READ addr=00000004 data=05012005 error=0
+# 131810000 APB  READ addr=00000008 data=544f4d42 error=0
+# 133310000 APB  READ addr=00000000 data=00000014 error=0
+# 133810000 APB  READ addr=00000004 data=05012005 error=0
+# 134310000 APB  READ addr=00000008 data=544f4d42 error=0
+# 135810000 APB  READ addr=00000000 data=00000014 error=0
+# 136310000 APB  READ addr=00000004 data=05012005 error=0
+# 136810000 APB  READ addr=00000008 data=544f4d42 error=0
+# 138310000 APB  READ addr=00000000 data=00000014 error=0
+# 138810000 APB  READ addr=00000004 data=05012005 error=0
+# 139310000 APB  READ addr=00000008 data=544f4d42 error=0
+# 140810000 APB  READ addr=00000000 data=00000014 error=0
+# 141310000 APB  READ addr=00000004 data=05012005 error=0
+# 141810000 APB  READ addr=00000008 data=544f4d42 error=0
+# 144050000 APB  READ addr=00000000 data=00000014 error=0
+# 144550000 APB  READ addr=00000004 data=05012005 error=0
+# 145050000 APB  READ addr=00000008 data=544f4d42 error=0
+# 147290000 APB  READ addr=00000000 data=00000014 error=0
+# 147790000 APB  READ addr=00000004 data=05012005 error=0
+# 148290000 APB  READ addr=00000008 data=544f4d42 error=0
+# 150530000 APB  READ addr=00000000 data=00000014 error=0
+# 151030000 APB  READ addr=00000004 data=05012005 error=0
+# 151530000 APB  READ addr=00000008 data=544f4d42 error=0
+# 153770000 APB  READ addr=00000000 data=00000014 error=0
+# 154270000 APB  READ addr=00000004 data=05012005 error=0
+# 154770000 APB  READ addr=00000008 data=544f4d42 error=0
+# 157010000 APB  READ addr=00000000 data=00000014 error=0
+# 157510000 APB  READ addr=00000004 data=05012005 error=0
+# 158010000 APB  READ addr=00000008 data=544f4d42 error=0
+# 160990000 APB  READ addr=00000000 data=00000014 error=0
+# 161490000 APB  READ addr=00000004 data=05012005 error=0
+# 161990000 APB  READ addr=00000008 data=544f4d42 error=0
+# 164970000 APB  READ addr=00000000 data=00000014 error=0
+# 165470000 APB  READ addr=00000004 data=05012005 error=0
+# 165970000 APB  READ addr=00000008 data=544f4d42 error=0
+# 168950000 APB  READ addr=00000000 data=00000014 error=0
+# 169450000 APB  READ addr=00000004 data=05012005 error=0
+# 169950000 APB  READ addr=00000008 data=544f4d42 error=0
+# 172930000 APB  READ addr=00000000 data=00000014 error=0
+# 173430000 APB  READ addr=00000004 data=05012005 error=0
+# 173930000 APB  READ addr=00000008 data=544f4d42 error=0
+# 177650000 APB  READ addr=00000000 data=00000014 error=0
+# 178150000 APB  READ addr=00000004 data=05012005 error=0
+# 178650000 APB  READ addr=00000008 data=544f4d42 error=0
+# 182370000 APB  READ addr=00000000 data=00000014 error=0
+# 182870000 APB  READ addr=00000004 data=05012005 error=0
+# 183370000 APB  READ addr=00000008 data=544f4d42 error=0
+# 187090000 APB  READ addr=00000000 data=00000014 error=0
+# 187590000 APB  READ addr=00000004 data=05012005 error=0
+# 188090000 APB  READ addr=00000008 data=544f4d42 error=0
+# 188450000 APB  READ addr=0000000c data=4d494b48 error=0
+# 189810000 APB  READ addr=00000000 data=00000014 error=0
+# 190310000 APB  READ addr=00000004 data=05012005 error=0
+# 190810000 APB  READ addr=00000008 data=544f4d42 error=0
+# 191170000 APB  READ addr=0000000c data=4d494b48 error=0
+# 192530000 APB  READ addr=00000000 data=00000014 error=0
+# 193030000 APB  READ addr=00000004 data=05012005 error=0
+# 193530000 APB  READ addr=00000008 data=544f4d42 error=0
+# 193890000 APB  READ addr=0000000c data=4d494b48 error=0
+# 195250000 APB  READ addr=00000000 data=00000014 error=0
+# 195750000 APB  READ addr=00000004 data=05012005 error=0
+# 196250000 APB  READ addr=00000008 data=544f4d42 error=0
+# 196610000 APB  READ addr=0000000c data=4d494b48 error=0
+# 197970000 APB  READ addr=00000000 data=00000014 error=0
+# 198470000 APB  READ addr=00000004 data=05012005 error=0
+# 198970000 APB  READ addr=00000008 data=544f4d42 error=0
+# 199330000 APB  READ addr=0000000c data=4d494b48 error=0
+# 200690000 APB  READ addr=00000000 data=00000014 error=0
+# 201190000 APB  READ addr=00000004 data=05012005 error=0
+# 201690000 APB  READ addr=00000008 data=544f4d42 error=0
+# 202050000 APB  READ addr=0000000c data=4d494b48 error=0
+# 204150000 APB  READ addr=00000000 data=00000014 error=0
+# 204650000 APB  READ addr=00000004 data=05012005 error=0
+# 205150000 APB  READ addr=00000008 data=544f4d42 error=0
+# 205510000 APB  READ addr=0000000c data=4d494b48 error=0
+# 207610000 APB  READ addr=00000000 data=00000014 error=0
+# 208110000 APB  READ addr=00000004 data=05012005 error=0
+# 208610000 APB  READ addr=00000008 data=544f4d42 error=0
+# 208970000 APB  READ addr=0000000c data=4d494b48 error=0
+# 211070000 APB  READ addr=00000000 data=00000014 error=0
+# 211570000 APB  READ addr=00000004 data=05012005 error=0
+# 212070000 APB  READ addr=00000008 data=544f4d42 error=0
+# 212430000 APB  READ addr=0000000c data=4d494b48 error=0
+# 214530000 APB  READ addr=00000000 data=00000014 error=0
+# 215030000 APB  READ addr=00000004 data=05012005 error=0
+# 215530000 APB  READ addr=00000008 data=544f4d42 error=0
+# 215890000 APB  READ addr=0000000c data=4d494b48 error=0
+# 217990000 APB  READ addr=00000000 data=00000014 error=0
+# 218490000 APB  READ addr=00000004 data=05012005 error=0
+# 218990000 APB  READ addr=00000008 data=544f4d42 error=0
+# 219350000 APB  READ addr=0000000c data=4d494b48 error=0
+# 222190000 APB  READ addr=00000000 data=00000014 error=0
+# 222690000 APB  READ addr=00000004 data=05012005 error=0
+# 223190000 APB  READ addr=00000008 data=544f4d42 error=0
+# 223550000 APB  READ addr=0000000c data=4d494b48 error=0
+# 226390000 APB  READ addr=00000000 data=00000014 error=0
+# 226890000 APB  READ addr=00000004 data=05012005 error=0
+# 227390000 APB  READ addr=00000008 data=544f4d42 error=0
+# 227750000 APB  READ addr=0000000c data=4d494b48 error=0
+# 230590000 APB  READ addr=00000000 data=00000014 error=0
+# 231090000 APB  READ addr=00000004 data=05012005 error=0
+# 231590000 APB  READ addr=00000008 data=544f4d42 error=0
+# 231950000 APB  READ addr=0000000c data=4d494b48 error=0
+# 235530000 APB  READ addr=00000000 data=00000014 error=0
+# 236030000 APB  READ addr=00000004 data=05012005 error=0
+# 236530000 APB  READ addr=00000008 data=544f4d42 error=0
+# 236890000 APB  READ addr=0000000c data=4d494b48 error=0
+# 240470000 APB  READ addr=00000000 data=00000014 error=0
+# 240970000 APB  READ addr=00000004 data=05012005 error=0
+# 241470000 APB  READ addr=00000008 data=544f4d42 error=0
+# 241830000 APB  READ addr=0000000c data=4d494b48 error=0
+# PASS lab4 Nios II firmware: 16 APB readback bytes
+# 245410000 APB  READ addr=00000000 data=00000014 error=0
+# 245910000 APB  READ addr=00000004 data=05012005 error=0
+# 246410000 APB  READ addr=00000008 data=544f4d42 error=0
+# 246770000 APB  READ addr=0000000c data=4d494b48 error=0
+# 250350000 APB  READ addr=00000000 data=00000014 error=0
+# 250850000 APB  READ addr=00000004 data=05012005 error=0
+# 251350000 APB  READ addr=00000008 data=544f4d42 error=0
+# 251710000 APB  READ addr=0000000c data=4d494b48 error=0
+# 255290000 APB  READ addr=00000000 data=00000014 error=0
+# 255790000 APB  READ addr=00000004 data=05012005 error=0
+# 256290000 APB  READ addr=00000008 data=544f4d42 error=0
+# 256650000 APB  READ addr=0000000c data=4d494b48 error=0
+# 260230000 APB  READ addr=00000000 data=00000014 error=0
+# 260730000 APB  READ addr=00000004 data=05012005 error=0
+# 261230000 APB  READ addr=00000008 data=544f4d42 error=0
+# 261590000 APB  READ addr=0000000c data=4d494b48 error=0
+# 265170000 APB  READ addr=00000000 data=00000014 error=0
+# 265670000 APB  READ addr=00000004 data=05012005 error=0
+# 266170000 APB  READ addr=00000008 data=544f4d42 error=0
+# 266530000 APB  READ addr=0000000c data=4d494b48 error=0
+# 270110000 APB  READ addr=00000000 data=00000014 error=0
+# 270610000 APB  READ addr=00000004 data=05012005 error=0
+# 271110000 APB  READ addr=00000008 data=544f4d42 error=0
+# 271470000 APB  READ addr=0000000c data=4d494b48 error=0
+# 275050000 APB  READ addr=00000000 data=00000014 error=0
+# 275550000 APB  READ addr=00000004 data=05012005 error=0
+# 276050000 APB  READ addr=00000008 data=544f4d42 error=0
+# 276410000 APB  READ addr=0000000c data=4d494b48 error=0
+# 279990000 APB  READ addr=00000000 data=00000014 error=0
+# 280490000 APB  READ addr=00000004 data=05012005 error=0
+# 280990000 APB  READ addr=00000008 data=544f4d42 error=0
+# 281350000 APB  READ addr=0000000c data=4d494b48 error=0
+# 284930000 APB  READ addr=00000000 data=00000014 error=0
+# 285430000 APB  READ addr=00000004 data=05012005 error=0
+# 285930000 APB  READ addr=00000008 data=544f4d42 error=0
+# 286290000 APB  READ addr=0000000c data=4d494b48 error=0
+# 289870000 APB  READ addr=00000000 data=00000014 error=0
+# 290370000 APB  READ addr=00000004 data=05012005 error=0
+# 290870000 APB  READ addr=00000008 data=544f4d42 error=0
+# 291230000 APB  READ addr=0000000c data=4d494b48 error=0
+# 294810000 APB  READ addr=00000000 data=00000014 error=0
+# 295310000 APB  READ addr=00000004 data=05012005 error=0
+# 295810000 APB  READ addr=00000008 data=544f4d42 error=0
+# 296170000 APB  READ addr=0000000c data=4d494b48 error=0
+# 299750000 APB  READ addr=00000000 data=00000014 error=0
